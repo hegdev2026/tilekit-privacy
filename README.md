@@ -6,15 +6,7 @@ Public legal pages for the ToolBox app, served by GitHub Pages.
 
 | Page | URL |
 |---|---|
-| Privacy Policy, English | https://hegdev2026.github.io/toolbox-privacy/ |
-| Privacy Policy, हिन्दी | https://hegdev2026.github.io/toolbox-privacy/privacy-hi.html |
-| Privacy Policy, ಕನ್ನಡ | https://hegdev2026.github.io/toolbox-privacy/privacy-kn.html |
-| Privacy Policy, తెలుగు | https://hegdev2026.github.io/toolbox-privacy/privacy-te.html |
-| Privacy Policy, தமிழ் | https://hegdev2026.github.io/toolbox-privacy/privacy-ta.html |
-| Privacy Policy, മലയാളം | https://hegdev2026.github.io/toolbox-privacy/privacy-ml.html |
-| Privacy Policy, ગુજરાતી | https://hegdev2026.github.io/toolbox-privacy/privacy-gu.html |
-| Privacy Policy, मराठी | https://hegdev2026.github.io/toolbox-privacy/privacy-mr.html |
-| Privacy Policy, ਪੰਜਾਬੀ | https://hegdev2026.github.io/toolbox-privacy/privacy-pa.html |
+| Privacy Policy (English, हिन्दी, ಕನ್ನಡ, తెలుగు, தமிழ், മലയാളം, ગુજરાતી, मराठी, ਪੰਜਾਬੀ; language menu at the top, or `?lang=hi`) | https://hegdev2026.github.io/toolbox-privacy/ |
 | Terms of Use | https://hegdev2026.github.io/toolbox-privacy/terms.html |
 | Copyright and Credits | https://hegdev2026.github.io/toolbox-privacy/copyright.html |
 | Disclaimer | https://hegdev2026.github.io/toolbox-privacy/disclaimer.html |
@@ -22,7 +14,7 @@ Public legal pages for the ToolBox app, served by GitHub Pages.
 Last updated: 27 November 2026. The English text is authoritative;
 translations are provided for convenience.
 
-Questions or privacy requests: [open an issue](https://github.com/hegdev2026/toolbox-privacy/issues).
+Questions or privacy requests: hegdev.official@gmail.com (or [open an issue](https://github.com/hegdev2026/toolbox-privacy/issues)).
 
 ## Do not edit these files by hand
 

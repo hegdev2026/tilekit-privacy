@@ -114,6 +114,8 @@ nav.toc a span{flex:none;width:22px;text-align:right;color:var(--link);font-weig
 .contact p{margin:0;opacity:.95}
 .contact a{color:inherit;font-weight:600}
 
+html[data-lang] .pane[data-lang]{display:none}
+html[data-lang="en"] .pane[data-lang="en"],html[data-lang="hi"] .pane[data-lang="hi"],html[data-lang="kn"] .pane[data-lang="kn"],html[data-lang="te"] .pane[data-lang="te"],html[data-lang="ta"] .pane[data-lang="ta"],html[data-lang="ml"] .pane[data-lang="ml"],html[data-lang="gu"] .pane[data-lang="gu"],html[data-lang="mr"] .pane[data-lang="mr"],html[data-lang="pa"] .pane[data-lang="pa"]{display:block}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;margin:12px auto 48px;color:var(--muted);font-size:.88rem}
 footer span{max-width:720px}
 .foot-links{display:flex;gap:16px}
