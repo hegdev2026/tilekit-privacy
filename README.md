@@ -6,13 +6,15 @@ Public legal pages for the ToolBox app, served by GitHub Pages.
 
 | Page | URL |
 |---|---|
-| Privacy Policy (English, हिन्दी, ಕನ್ನಡ, తెలుగు, தமிழ், മലയാളം, ગુજરાતી, मराठी, ਪੰਜਾਬੀ; language menu at the top, or `?lang=hi`) | https://hegdev2026.github.io/toolbox-privacy/ |
+| Privacy Policy | https://hegdev2026.github.io/toolbox-privacy/ |
 | Terms of Use | https://hegdev2026.github.io/toolbox-privacy/terms.html |
 | Copyright and Credits | https://hegdev2026.github.io/toolbox-privacy/copyright.html |
 | Disclaimer | https://hegdev2026.github.io/toolbox-privacy/disclaimer.html |
 
-Last updated: 27 November 2026. The English text is authoritative;
-translations are provided for convenience.
+Every page is available in English, हिन्दी, ಕನ್ನಡ, తెలుగు, தமிழ், മലയാളം, ગુજરાતી, मराठी, ਪੰਜਾਬੀ: use the language menu at the top, or
+add `?lang=hi` (kn, te, ta, ml, gu, mr, pa) to the address. Last updated:
+27 November 2026. The English text is authoritative; translations
+are provided for convenience.
 
 Questions or privacy requests: hegdev.official@gmail.com (or [open an issue](https://github.com/hegdev2026/toolbox-privacy/issues)).
 
@@ -20,7 +22,7 @@ Questions or privacy requests: hegdev.official@gmail.com (or [open an issue](htt
 
 They are generated from the ToolBox app repository, from the same text the app
 shows under Settings (`lib/features/settings/domain/services/legal_documents.dart`
-and `privacy_translations/`), so the app, these pages and the Play Console Data
+and `legal_translations/`), so the app, these pages and the Play Console Data
 safety form always agree:
 
 ```sh

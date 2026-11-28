@@ -17,7 +17,7 @@
     if (meta) meta.setAttribute('content', BG[resolved(t)]);
     var label = document.querySelector('.theme-name');
     var opt = document.querySelector('[data-theme-option="' + t + '"] .opt');
-    if (label && opt) label.textContent = opt.textContent;
+    if (label && opt) label.innerHTML = opt.innerHTML;
     var buttons = document.querySelectorAll('[data-theme-option]');
     for (var i = 0; i < buttons.length; i++) {
       buttons[i].setAttribute('aria-pressed', String(buttons[i].getAttribute('data-theme-option') === t));
@@ -57,6 +57,9 @@
   document.addEventListener('DOMContentLoaded', function () {
     apply(stored());
     if (LANGS.length) setLang(root.getAttribute('data-lang') || 'en');
+    var tabs = document.querySelector('.tabs');
+    var cur = tabs && tabs.querySelector('[aria-current]');
+    if (cur && cur.offsetLeft + cur.offsetWidth > tabs.clientWidth) tabs.scrollLeft = cur.offsetLeft - 16;
     var menus = document.querySelectorAll('details.menu');
     function closeAll(except) {
       for (var i = 0; i < menus.length; i++) if (menus[i] !== except) menus[i].open = false;
