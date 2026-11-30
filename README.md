@@ -13,7 +13,7 @@ Public legal pages for the TileKit app, served by GitHub Pages.
 
 Every page is available in English, हिन्दी, ಕನ್ನಡ, తెలుగు, தமிழ், മലയാളം, ગુજરાતી, मराठी, ਪੰਜਾਬੀ: use the language menu at the top, or
 add `?lang=hi` (kn, te, ta, ml, gu, mr, pa) to the address. Last updated:
-27 November 2026. The English text is authoritative; translations
+30 November 2026. The English text is authoritative; translations
 are provided for convenience.
 
 Questions or privacy requests: hegdev.official@gmail.com (or [open an issue](https://github.com/hegdev2026/tilekit-privacy/issues)).
