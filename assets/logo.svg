@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="sunset" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF6A3D"/><stop offset="1" stop-color="#E8287A"/></linearGradient>
+    <linearGradient id="ocean" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2FE0C0"/><stop offset="1" stop-color="#4C8DFF"/></linearGradient>
+    <linearGradient id="forest" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34D399"/><stop offset="1" stop-color="#A3E635"/></linearGradient>
+    <linearGradient id="lavender" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B5CF6"/><stop offset="1" stop-color="#DB2777"/></linearGradient>
+    <radialGradient id="bg" cx="0.3" cy="0.2" r="1"><stop offset="0" stop-color="#1C1C26"/><stop offset="1" stop-color="#08080C"/></radialGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="230" fill="url(#bg)"/>
+  <rect x="196.0" y="196.0" width="296.0" height="296.0" rx="84.0" fill="url(#sunset)"/>
+  <rect x="532.0" y="196.0" width="296.0" height="296.0" rx="84.0" fill="url(#ocean)"/>
+  <rect x="196.0" y="532.0" width="296.0" height="296.0" rx="84.0" fill="url(#forest)"/>
+  <rect x="532.0" y="532.0" width="296.0" height="296.0" rx="84.0" fill="url(#lavender)"/>
+  <g stroke="#fff" stroke-width="30.0" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <path d="M280.0 344.0H408.0M344.0 280.0V408.0"/>
+  <path d="M610.0 308.0H750.0M720.0 278.0L750.0 308.0L720.0 338.0"/>
+  <path d="M750.0 380.0H610.0M640.0 350.0L610.0 380.0L640.0 410.0"/>
+  <path d="M288.0 606.0H370.0L400.0 636.0V754.0H288.0Z"/>
+  <path stroke-width="24.0" d="M322.0 684.0H366.0M322.0 716.0H352.0"/>
+  <rect x="616.0" y="616.0" width="48.0" height="48.0" rx="10.0"/>
+  <rect x="696.0" y="616.0" width="48.0" height="48.0" rx="10.0"/>
+  <rect x="616.0" y="696.0" width="48.0" height="48.0" rx="10.0"/>
+  </g>
+  <rect x="697.0" y="697.0" width="22.0" height="22.0" rx="5.0" fill="#fff"/>
+  <rect x="723.0" y="723.0" width="22.0" height="22.0" rx="5.0" fill="#fff"/>
+</svg>

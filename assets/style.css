@@ -42,9 +42,7 @@ header.bar{position:sticky;top:0;z-index:20;background:var(--card);border-bottom
 .tools{display:flex;gap:8px;align-items:center;order:3;flex:none}
 .tabs{order:2}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.01em;color:var(--fg);text-decoration:none;flex:none}
-.logo{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;color:#fff;
-  background:linear-gradient(135deg,var(--hero-a),var(--hero-b))}
-[data-theme="black"] .logo,[data-theme="ocean"] .logo,[data-theme="forest"] .logo{background:linear-gradient(135deg,var(--link),var(--hero-b))}
+.logo{display:block;width:34px;height:34px;flex:none}
 .tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;min-width:0;flex:1}
 .tabs::-webkit-scrollbar{display:none}
 .tabs a{flex:none;padding:7px 12px;border-radius:999px;font-size:.9rem;font-weight:500;color:var(--muted);text-decoration:none}
