@@ -1,6 +1,6 @@
 // Theme picker: System, Light, Black, Ocean, Forest, Lavender.
 (function () {
-  var KEY = 'toolbox-theme';
+  var KEY = 'tilekit-theme';
   var BG = { light: '#F2F2F7', black: '#000000', ocean: '#06121E', forest: '#07130E', lavender: '#F5F3FB' };
   var NAMES = { system: 'System', light: 'Light', black: 'Black', ocean: 'Ocean', forest: 'Forest', lavender: 'Lavender' };
   var root = document.documentElement;
@@ -27,8 +27,8 @@
 
   // Language (privacy page only): ?lang=, then the saved choice, then the
   // browser language, then English. English is shown when JavaScript is off.
-  var LKEY = 'toolbox-lang';
-  var langMeta = document.querySelector('meta[name="toolbox-languages"]');
+  var LKEY = 'tilekit-lang';
+  var langMeta = document.querySelector('meta[name="tilekit-languages"]');
   var LANGS = langMeta ? langMeta.getAttribute('content').split(',') : [];
   function pickLang() {
     var q = (location.search.match(/[?&]lang=([a-z]{2})/) || [])[1];

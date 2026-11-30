@@ -1,33 +1,33 @@
-# ToolBox — Privacy Policy, Terms, Copyright and Disclaimer
+# TileKit — Privacy Policy, Terms, Copyright and Disclaimer
 
-Public legal pages for the ToolBox app, served by GitHub Pages.
+Public legal pages for the TileKit app, served by GitHub Pages.
 
-**Google Play Console privacy policy URL:** https://hegdev2026.github.io/toolbox-privacy/
+**Google Play Console privacy policy URL:** https://hegdev2026.github.io/tilekit-privacy/
 
 | Page | URL |
 |---|---|
-| Privacy Policy | https://hegdev2026.github.io/toolbox-privacy/ |
-| Terms of Use | https://hegdev2026.github.io/toolbox-privacy/terms.html |
-| Copyright and Credits | https://hegdev2026.github.io/toolbox-privacy/copyright.html |
-| Disclaimer | https://hegdev2026.github.io/toolbox-privacy/disclaimer.html |
+| Privacy Policy | https://hegdev2026.github.io/tilekit-privacy/ |
+| Terms of Use | https://hegdev2026.github.io/tilekit-privacy/terms.html |
+| Copyright and Credits | https://hegdev2026.github.io/tilekit-privacy/copyright.html |
+| Disclaimer | https://hegdev2026.github.io/tilekit-privacy/disclaimer.html |
 
 Every page is available in English, हिन्दी, ಕನ್ನಡ, తెలుగు, தமிழ், മലയാളം, ગુજરાતી, मराठी, ਪੰਜਾਬੀ: use the language menu at the top, or
 add `?lang=hi` (kn, te, ta, ml, gu, mr, pa) to the address. Last updated:
 27 November 2026. The English text is authoritative; translations
 are provided for convenience.
 
-Questions or privacy requests: hegdev.official@gmail.com (or [open an issue](https://github.com/hegdev2026/toolbox-privacy/issues)).
+Questions or privacy requests: hegdev.official@gmail.com (or [open an issue](https://github.com/hegdev2026/tilekit-privacy/issues)).
 
 ## Do not edit these files by hand
 
-They are generated from the ToolBox app repository, from the same text the app
+They are generated from the TileKit app repository, from the same text the app
 shows under Settings (`lib/features/settings/domain/services/legal_documents.dart`
 and `legal_translations/`), so the app, these pages and the Play Console Data
 safety form always agree:
 
 ```sh
-cd toolbox
-make privacy-pages OUT=../path/to/toolbox-privacy
+cd tilekit
+make privacy-pages OUT=../path/to/tilekit-privacy
 ```
 
 ## Publishing

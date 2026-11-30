@@ -1,4 +1,4 @@
-/* ToolBox legal pages. Palettes mirror lib/core/theme/app_colors.dart. */
+/* TileKit legal pages. Palettes mirror lib/core/theme/app_colors.dart. */
 @font-face{font-family:"Inter";src:url("inter.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
 :root,[data-theme="light"]{
   --bg:#F2F2F7;--card:#FFFFFF;--fg:#111114;--muted:#4A4A55;--border:#E0E0E7;
